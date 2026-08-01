@@ -1,0 +1,15 @@
+ticket-market-pro/
+├── server.js           entry point — serves the API and the frontend
+├── db.js               SQLite schema and connection
+├── middleware/auth.js   JWT auth checks (user + admin)
+├── routes/
+│   ├── auth.js          register / login / profile
+│   ├── listings.js      browse / post / edit / delete / payment notices
+│   ├── messages.js      user side of the support chat
+│   ├── admin.js         admin passcode, overview, users, listings, inbox
+│   └── payments.js      ⚠️ stub only — see "About payments" below
+├── public/
+│   ├── index.html / app.js / styles.css   the public site
+│   └── admin.html / admin.js              the admin dashboard (at /admin)
+├── .env.example
+└── package.json
